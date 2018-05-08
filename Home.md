@@ -67,14 +67,18 @@ This is a shame. If you'd like to give up at this point, be my guest! :) <br /> 
    ## [[But this is nothing literally a few bits of code cannot fix!]] <br />
    #### Therefore, we must run a simple one-line application in the Terminal that will run in the background and allow us to capture every sample from each channel. At 500Hz+, this is accurate enough to capture reliable (and in time, hopefully replicable) EEG data. Incredible? You be the Judge... <br />
 3. But, first things first. We must determine the IP address of your Muse headset. To do this in Ubuntu, find the Bluetooth Setting Panel. Here is one way to do it: <br />
-   ![Access the Bluetooth Settings from the little icon at the top right in Ubuntu 16.04](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/bluetooth_settings.png)
-   ![In this new menu, once you click on the paied Muse device, the address should appear at the right side](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/IP_example.png)
-5. ![Once you have the Muse Device's IP address, you can type the following command into your Terminal window. Here is an example of a muse-io command that will work for acquiring up to 8 channels of EEG data at known 10/20 sites](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/bluetooth_before_muse.png)
+4. Access the Bluetooth Settings from the little icon at the top right in Ubuntu 16.04.
+![BluetoothSettings](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/bluetooth_settings.png)
+5. In this new menu, once you click on the paied Muse device, the address should appear at the right side.
+![IPAddressExample](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/IP_example.png)
+6. Once you have the Muse Device's IP address, you can type the following command into your Terminal window. Here is an example of a muse-io command that will work for acquiring up to 8 channels of EEG data at known 10/20 sites.
+![muse_io_cmd](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/bluetooth_before_muse.png)
 Typically, the form will be something like this: <br />
    `>> muse-io --no-dsp --lsl-eeg EEG --preset AB --device XX:XX:XX:XX:XX:XX` <br />
    Just replace the XX's above with the Muse device's IP address you have located earlier.
-   ![Once you run this command, muse-io will take a moment to search for the Muse device, and once it finds it, you should get a screen similar to this:](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/Muse_connected.png)
-This screen shows you live stats about different parameters of your Muse device. Leave this process running (You can even minimize it if you'd like) for the duration of the recording.
+7. Once you run this command, muse-io will take a moment to search for the Muse device, and once it finds it, you should get a screen similar to this:
+![Muse_connected](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/Muse_connected.png)
+This screen displays live stats about different parameters of your Muse device. Leave this process running (You can even minimize it if you'd like) for the duration of the recording.
 
 #### Windows
 1. Plug in the photo diode to the socket on the right side of the Muse device (the side with the button and the light).
