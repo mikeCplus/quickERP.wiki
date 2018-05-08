@@ -21,4 +21,4 @@ ___________________________________________________________
 * [Scripts](https://github.com/mikeCplus/Muse_EEG/wiki/Scripts)
   * [study_run.py](https://github.com/mikeCplus/Muse_EEG/wiki/Scripts#study_runpy)
   * [scripts/acquire.py](https://github.com/mikeCplus/Muse_EEG/wiki/Scripts#scriptsacquirepy)
-  * [scripts/task_skeleton](https://github.com/mikeCplus/Muse_EEG/wiki/Scripts#scriptsacquirepy)
+  * [scripts/task_skeleton](https://github.com/mikeCplus/Muse_EEG/wiki/Scripts#scriptstask_skeletonpy)
