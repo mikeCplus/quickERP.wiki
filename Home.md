@@ -71,10 +71,10 @@ This is a shame. If you'd like to give up at this point, be my guest! :) <br /> 
 4. In this new menu, once you click on the paied Muse device, the address should appear at the right side.
 ![IPAddressExample](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/IP_example.png)
 5. Once you have the Muse Device's IP address, you can type the following command into your Terminal window. Here is an example of a muse-io command that will work for acquiring up to 8 channels of EEG data at known 10/20 sites.
-![muse_io_cmd](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/bluetooth_before_muse.png)
+![muse_io_cmd](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/bluetooth_before_muse.png) <br />
 Typically, the form will be something like this: <br />
-   `>> muse-io --no-dsp --lsl-eeg EEG --preset AB --device XX:XX:XX:XX:XX:XX` <br />
-   Just replace the XX's above with the Muse device's IP address you have located earlier.
+`>> muse-io --no-dsp --lsl-eeg EEG --preset AB --device XX:XX:XX:XX:XX:XX` <br />
+Simply replace the XX's above with the Muse device's IP address you have located earlier.
 6. Once you run this command, muse-io will take a moment to search for the Muse device, and once it finds it, you should get a screen similar to this:
 ![Muse_connected](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/Muse_connected.png)
 This screen displays live stats about different parameters of your Muse device. Leave this process running (You can even minimize it if you'd like) for the duration of the recording.
@@ -94,7 +94,7 @@ This screen displays live stats about different parameters of your Muse device. 
 5. An export script ([[NOT YET WRITTEN]]) will convert and export the resulting data into a format that can be imported into ERPScore and EEGLAB for further analysis.
 #### Windows
 1. Plug in the photo diode to the socket on the right side of the Muse device (the side with the button and the light).
-2. Follow steps 2-5 under [Linux/MacOS Usage examples] 
+2. Follow steps 2-5 under [Linux/MacOS Usage examples](https://github.com/mikeCplus/Muse_EEG/wiki#linuxmacos-1).
 
 ### Scripts
 #### study_run.py
