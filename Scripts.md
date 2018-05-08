@@ -1,5 +1,5 @@
 ### Table of Contents
-* [study_run.py](https://github.com/mikeCplus/Muse_EEG/wiki#study_runpy)
+* [study_run.py](https://github.com/mikeCplus/Muse_EEG/wiki/Scripts#study_runpy)
 * [scripts/acquire.py](https://github.com/mikeCplus/Muse_EEG/wiki#scriptsacquirepy)
 * [scripts/task_skelleton](https://github.com/mikeCplus/Muse_EEG/wiki#scriptstask_skeletonpy)
 
