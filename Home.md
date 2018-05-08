@@ -79,7 +79,7 @@ This screen shows you live stats about different parameters of your Muse device.
 #### Windows
 1. Plug in the photo diode to the socket on the right side of the Muse device (the side with the button and the light).
 2. Turn on BlueTooth discovery on both your computer and the Muse headset (by pressing and holding the button on the Muse device for about 5 seconds, and you should be able to see Muse with some number under your available bluetooth devices. For now, the Muse will be 'paired' but will not be able to remain connected.
-3. [[WE NEED TO FIGURE OUT THE REST - LEAVE AN ISSUE IF A QUICK, EASY, AND ELEGANT SOLUTION IS AVAILABLE]]
+3. [[WE NEED TO FIGURE OUT THE REST - [LEAVE AN ISSUE](https://github.com/mikeCplus/Muse_EEG/issues) IF A QUICK, EASY, AND ELEGANT SOLUTION IS AVAILABLE]]
 
 ### Usage
 #### Linux/MacOS
