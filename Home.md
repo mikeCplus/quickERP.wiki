@@ -1,8 +1,8 @@
 ## Muse EEG v.0.0.1 (18.05.08)  
-###### Inspired by Brenda de Wit
-###### Written by Mike Cichonski, Brad Kennedy, and Tyler Collins
-###### For the Brock University Cognitive and Affective Neuroscience Laboratory (BUCANL) 
-###### Under the supervision of Dr. Sidney Segalowitz, PhD
+##### Inspired by Brenda de Wit
+##### Written by Mike Cichonski, Brad Kennedy, and Tyler Collins
+##### For the Brock University Cognitive and Affective Neuroscience Laboratory (BUCANL) 
+##### Under the supervision of Dr. Sidney Segalowitz, PhD
 ___________________________________________________________
 
 # The Wiki
