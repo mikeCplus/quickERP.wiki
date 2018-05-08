@@ -12,7 +12,7 @@ ___________________________________________________________
   * [Requirements](https://github.com/mikeCplus/Muse_EEG/wiki/Download-and-Install#requirements)
   * [Linux/MacOS](https://github.com/mikeCplus/Muse_EEG/wiki/Download-and-Install#linuxmacos-recommended)
   * [Windows](https://github.com/mikeCplus/Muse_EEG/wiki/Download-and-Install#windows)
-* [Setup](https://github.com/mikeCplus/Muse_EEG/wiki#setup)
+* [Setup](https://github.com/mikeCplus/Muse_EEG/wiki/Setup)
   * [Linux/MacOS](https://github.com/mikeCplus/Muse_EEG/wiki#linuxmacos)
   * [Windows](https://github.com/mikeCplus/Muse_EEG/wiki#windows-1)
 * [Usage](https://github.com/mikeCplus/Muse_EEG/wiki#usage)
