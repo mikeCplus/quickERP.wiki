@@ -21,5 +21,5 @@ This screen displays live stats about different parameters of your Muse device. 
 
 #### Windows
 1. Turn on BlueTooth discovery on both your computer and the Muse headset (by pressing and holding the button on the Muse device for about 5 seconds, and you should be able to see Muse with some number under your available bluetooth devices. For now, the Muse will be 'paired' but will not be able to remain connected.
-2. [[[WE NEED TO FIGURE OUT THE REST - [LEAVE AN ISSUE](https://github.com/mikeCplus/Muse_EEG/issues) IF A QUICK, EASY, AND ELEGANT SOLUTION IS AVAILABLE]]]
+2. [[WE NEED TO FIGURE OUT THE REST - LEAVE AN ISSUE IF A QUICK, EASY, AND ELEGANT SOLUTION IS AVAILABLE]](https://github.com/mikeCplus/Muse_EEG/issues) 
 3. Chances are, it's not too different from Linux/MacOS. Fingers Crossed.
