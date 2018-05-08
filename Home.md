@@ -8,7 +8,7 @@ ___________________________________________________________
 
 # Home
 ##### Table of Contents
-* [Download/Install](https://github.com/mikeCplus/Muse_EEG/wiki#download-and-install)
+* [Download/Install](https://github.com/mikeCplus/Muse_EEG/wiki/Download-and-Install)
   * [Requirements](https://github.com/mikeCplus/Muse_EEG/wiki#requirements)
   * [Linux/MacOS](https://github.com/mikeCplus/Muse_EEG/wiki#linuxmacos-recommended)
   * [Windows](https://github.com/mikeCplus/Muse_EEG/wiki#windows)
