@@ -18,28 +18,28 @@ ___________________________________________________________
 ## Download and Install
 #### Requirements
 * Python 2.7 (Python 3 should also work)
-  * numpy
-  * matplotlib
-  * psychopy
+  * [numpy](http://www.numpy.org/)
+  * [matplotlib](https://matplotlib.org/)
+  * [psychopy](http://www.psychopy.org/)
 
 #### Linux/MacOS (Recommended)
-##### Assuming there is already a default native version of Python on these operating systems with most of the packages required to run this code, there is very little involved in getting MUSE_EEG downloaded and installed on Linux or MacOS:
-1. Make sure you open the BASH "terminal" app.
+##### Assuming there is already a default native version of Python on these operating systems with most of the packages required to run this code, there is very little involved in getting Muse_EEG downloaded and installed on Linux or MacOS:
+1. Make sure you open the BASH "Terminal" app.
 2. Navigate to a desired directory where you'd like MUSE_EEG to be downloaded and installed (use 'ls' to check all files and folders within the current directory, and use 'cd' to navigate to a new directory). There are many tutorials online that help teach the basics of using a BASH terminal, so we won't go into more detail here. 
 Below is a list of some extra resources that can help you get familiar with the most common bash commands necessary to use the BASH terminal. In particular, the most common commands you'll run into are: 'ls' (list), 'cd' (change directory), 'cp' (copy file/directory), 'mv'(move/rename a file), and some remote computing commands such as 'ssh' (secure shell - allows you to securely access a remote computer from your local machine), and 'scp/rsync' (secure copy/remote sync):
-    * https://www.codecademy.com/learn/learn-the-command-line
-    * https://www.udacity.com/course/linux-command-line-basics--ud595
-    * http://www.learnshell.org/ 
-    * https://www.bash.academy/
+    * [codecademy](https://www.codecademy.com/learn/learn-the-command-line)
+    * [udacity](https://www.udacity.com/course/linux-command-line-basics--ud595)
+    * [learnshell](http://www.learnshell.org/)
+    * [bashacademy](https://www.bash.academy/)
 3. Once you've navigated to the desired directory, you can clone (download) the MUSE_EEG repository from github into that directory using the following command in the BASH terminal, which uses SSH to download the entire repository to your selected directory:
-
->> git clone git@github.com:mikeCplus/Muse_EEG.git
-
+`git clone git@github.com:mikeCplus/Muse_EEG.git`
 If this doesn't work, you can try the alternate HTTPS link instead:
+`git clone https://github.com/mikeCplus/Muse_EEG.git`
 
->> git clone https://github.com/mikeCplus/Muse_EEG.git
+You should end up with something like this:
+![A failed attempt to clone using the SSH link, followed by a successful attempt to clone using the HTTPS link.]()
 
-Everything you need will be in that directory.
+Everything you need will be in the 'Muse_EEG' directory.
 
 4. (Optional) You may choose to rename the Muse_EEG folder to something more meaningful (i.e. the project or study name) if you wish.
 5. (Optional) In the terminal you may choose to navigate to within your (possibly renamed) MUSE_EEG folder by using the 'cd' command.   This will make things a little easier when running the inner functions.
