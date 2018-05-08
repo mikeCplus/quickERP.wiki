@@ -1,4 +1,4 @@
-### Usage
+### Table of Contents
 * [Linux/MacOS](https://github.com/mikeCplus/Muse_EEG/wiki/Usage#linuxmacos)
 * [Windows](https://github.com/mikeCplus/Muse_EEG/wiki/Usage#windows)
 
