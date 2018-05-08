@@ -59,7 +59,7 @@ Or, in the above case: <br /><br />
    be done. Or Google it? Alexa? Whatever.
 
 #### Windows
-##### There will be more information here about installing on Windows, but it should in principle be a very similar process to Linux or MacOS if the GitBash application is used as your terminal. Expect unexpected bugs. [[More testing to come!]]
+##### There will be more information here about installing on Windows, but it should, in principle, be a very similar process to Linux or MacOS if the GitBash application is used as your terminal. Expect unexpected bugs. [[More testing to come!]]
 1. Download and Install [GitBash](https://git-scm.com/download/win)
 2. Open up the GitBash terminal.
 3. Run steps 1-6 from the [Linux/MacOS instalation instructions](https://github.com/mikeCplus/Muse_EEG/wiki/_new#linuxmacos-recommended), but use the GitBash Terminal instead of the native Windows "Console".
