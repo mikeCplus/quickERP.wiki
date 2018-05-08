@@ -2,7 +2,6 @@
 * [Requirements](https://github.com/mikeCplus/Muse_EEG/wiki/Download-and-Install#requirements)
 * [Linux/MacOS](https://github.com/mikeCplus/Muse_EEG/wiki/Download-and-Install#linuxmacos-recommended)
 * [Windows](https://github.com/mikeCplus/Muse_EEG/wiki/Download-and-Install#windows)
-* [<-back](https://github.com/mikeCplus/Muse_EEG/wiki/)
 
 ## Download and Install
 ### Requirements
