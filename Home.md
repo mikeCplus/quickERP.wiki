@@ -3,9 +3,10 @@
 ##### Written by Mike Cichonski, Brad Kennedy, and Tyler Collins
 ##### For the Brock University Cognitive and Affective Neuroscience Laboratory (BUCANL) 
 ##### Under the supervision of Dr. Sidney Segalowitz, PhD
+##### Copyright © 2018
 ___________________________________________________________
 
-# The Wiki
+# Home
 ##### Table of Contents
 * [Download/Install](https://github.com/mikeCplus/Muse_EEG/wiki#download-and-install)
   * [Requirements](https://github.com/mikeCplus/Muse_EEG/wiki#requirements)
