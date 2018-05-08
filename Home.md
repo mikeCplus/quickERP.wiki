@@ -15,6 +15,9 @@ ___________________________________________________________
   * [Linux/MacOS](https://github.com/mikeCplus/Muse_EEG/wiki/_new#linuxmacos)
   * [Windows](https://github.com/mikeCplus/Muse_EEG/wiki/Home/_edit#windows-1)
 * [Usage](https://github.com/mikeCplus/Muse_EEG/wiki/_new#usage)
+  * [Linux/MacOS](https://github.com/mikeCplus/Muse_EEG/wiki#linuxmacos-1)
+  * [Windows](https://github.com/mikeCplus/Muse_EEG/wiki#windows-2)
+* [Scripts](https://github.com/mikeCplus/Muse_EEG/wiki#scripts)
 
 ## Download and Install
 #### Requirements
@@ -98,7 +101,7 @@ This screen displays live stats about different parameters of your Muse device. 
 
 ### Scripts
 #### study_run.py
-##### Procedure
+**PROCEDURE**
 * Creates a parallel process, such that one process acquires/aligns the data, and the other runs the task, both of which have access to the same UNIX timestamps and can thus record EEG data at a stable rate along with timestamps in parallel.
 **OUTPUT:**
 Output files from scripts/acquire.py
