@@ -60,48 +60,40 @@ Or, in the above case: <br /><br />
 
 ### Setup
 #### Linux/MacOS
-1. Plug in the photo diode to the socket on the right side of the Muse device (the side with the button and the light).
-2. Turn on BlueTooth discovery on both your computer and the Muse headset (by pressing and holding the button on the Muse device for about 5 seconds, and you should be able to see Muse with some number under your available bluetooth devices. For now, the Muse will be 'paired' but will not be able to remain connected.
+1. Turn on BlueTooth discovery on both your computer and the Muse headset (by pressing and holding the button on the Muse device for about 5 seconds, and you should be able to see Muse with some number under your available bluetooth devices. For now, the Muse will be 'paired' but will not be able to remain connected.
 ![Muse device is "paired' in BlueTooth but does not stay connected.](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/BlueTooth_MuseSettings.png)<br />
 This is a shame. If you'd like to give up at this point, be my guest! :) <br /> <br /> <br /> <br />
    ## [[But this is nothing literally a few bits of code cannot fix!]] <br />
    #### Therefore, we must run a simple one-line application in the Terminal that will run in the background and allow us to capture every sample from each channel. At 500Hz+, this is accurate enough to capture reliable (and in time, hopefully replicable) EEG data. Incredible? You be the Judge... <br />
-3. But, first things first. We must determine the IP address of your Muse headset. To do this in Ubuntu, find the Bluetooth Setting Panel. Here is one way to do it: <br />
-4. Access the Bluetooth Settings from the little icon at the top right in Ubuntu 16.04.
+2. But, first things first. We must determine the IP address of your Muse headset. To do this in Ubuntu, find the Bluetooth Setting Panel. Here is one way to do it: <br />
+3. Access the Bluetooth Settings from the little bluetooth icon at the top right in Ubuntu 16.04.
 ![BluetoothSettings](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/bluetooth_settings.png)
-5. In this new menu, once you click on the paied Muse device, the address should appear at the right side.
+4. In this new menu, once you click on the paied Muse device, the address should appear at the right side.
 ![IPAddressExample](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/IP_example.png)
-6. Once you have the Muse Device's IP address, you can type the following command into your Terminal window. Here is an example of a muse-io command that will work for acquiring up to 8 channels of EEG data at known 10/20 sites.
+5. Once you have the Muse Device's IP address, you can type the following command into your Terminal window. Here is an example of a muse-io command that will work for acquiring up to 8 channels of EEG data at known 10/20 sites.
 ![muse_io_cmd](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/bluetooth_before_muse.png)
 Typically, the form will be something like this: <br />
    `>> muse-io --no-dsp --lsl-eeg EEG --preset AB --device XX:XX:XX:XX:XX:XX` <br />
    Just replace the XX's above with the Muse device's IP address you have located earlier.
-7. Once you run this command, muse-io will take a moment to search for the Muse device, and once it finds it, you should get a screen similar to this:
+6. Once you run this command, muse-io will take a moment to search for the Muse device, and once it finds it, you should get a screen similar to this:
 ![Muse_connected](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/Muse_connected.png)
 This screen displays live stats about different parameters of your Muse device. Leave this process running (You can even minimize it if you'd like) for the duration of the recording.
 
 #### Windows
-1. Plug in the photo diode to the socket on the right side of the Muse device (the side with the button and the light).
-2. Turn on BlueTooth discovery on both your computer and the Muse headset (by pressing and holding the button on the Muse device for about 5 seconds, and you should be able to see Muse with some number under your available bluetooth devices. For now, the Muse will be 'paired' but will not be able to remain connected.
-3. [[WE NEED TO FIGURE OUT THE REST - [LEAVE AN ISSUE](https://github.com/mikeCplus/Muse_EEG/issues) IF A QUICK, EASY, AND ELEGANT SOLUTION IS AVAILABLE]]
+1. Turn on BlueTooth discovery on both your computer and the Muse headset (by pressing and holding the button on the Muse device for about 5 seconds, and you should be able to see Muse with some number under your available bluetooth devices. For now, the Muse will be 'paired' but will not be able to remain connected.
+2. [[WE NEED TO FIGURE OUT THE REST - [LEAVE AN ISSUE](https://github.com/mikeCplus/Muse_EEG/issues) IF A QUICK, EASY, AND ELEGANT SOLUTION IS AVAILABLE]]
 
 ### Usage
 #### Linux/MacOS
-1. In a new Terminal window (or tab), navigate to the root Muse_EEG folder, and type <br />
+1. Plug in the photo diode to the socket on the right side of the Muse device (the side with the button and the light).
+1. In a new Terminal window (or in a new tab), navigate to the root Muse_EEG folder, and type <br />
 `>> python study_run.py`` to begin the study 
-2. (Optional) A screen will appear giving you instructions to hold the diode you plugged in earlier against the screen. This will provide valuable data about the diagnostics of the file and whether or not it can be used in further analysis.
+2. (Optional) A screen will appear giving you instructions to hold the diode you plugged in earlier against the screen until a new prompt appears. This will provide valuable data about the diagnostics of the file and whether or not it can be used in further analysis.
 3. Run the entire task in a quiet, ideally artefact-free environment full of cortical data.
-4. An export script ([[NOT YET WRITTEN]]) will convert the resultimg data into a format acceptable for ERPScore and EEGLAB.
+4. An export script ([[NOT YET WRITTEN]]) will convert and export the resulting data into a format that can be imported into ERPScore and EEGLAB for further analysis.
 #### Windows
 1. In a new GitBash terminal, navigate to the root Muse_EEG folder, and type <br />
 >> python study_run.py`` to begin the study 
->> muse-io --no-dsp --lsl-eeg EEG --preset AB --device XX:XX:XX:XX:XX:XX`
-   Replace the XX's sbove with the Muse device's IP address. Leave this process running for the duration of the recording.
-2. In a new GitBash Terminal window, navigate to the root Muse_EEG folder, and type <br />
-`>> python study_run.py`` to begin the study 
-3. There will be more...
-4. And even more...
-5. But not too much :)
 
 ### Scripts
 #### study_run.py
