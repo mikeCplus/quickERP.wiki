@@ -10,78 +10,103 @@ ___________________________________________________________
 * [Download/Install](https://github.com/mikeCplus/Muse_EEG/wiki/_new#download-and-install)
   * [Requirements](https://github.com/mikeCplus/Muse_EEG/wiki/_new#requirements)
   * [Linux/MacOS](https://github.com/mikeCplus/Muse_EEG/wiki/_new#linuxmacos-recommended)
-  * [Windows 7/8/10](https://github.com/mikeCplus/Muse_EEG/wiki/_new#windows-7810-use-at-your-own-risk)
+  * [Windows](https://github.com/mikeCplus/Muse_EEG/wiki/Home/_edit#windows)
 * [Usage](https://github.com/mikeCplus/Muse_EEG/wiki/_new#usage)
   * [Linux/MacOS](https://github.com/mikeCplus/Muse_EEG/wiki/_new#linuxmacos)
-  * [Windows](https://github.com/mikeCplus/Muse_EEG/wiki/_new#windows-7810-use-at-your-own-risk)
+  * [Windows](https://github.com/mikeCplus/Muse_EEG/wiki/Home/_edit#windows-1)
 
 ## Download and Install
 #### Requirements
-* Python 2.7 (Python 3 should also work)
+* [Python](https://www.python.org/downloads/) (Both versions 2 and 3 should work)
   * [numpy](http://www.numpy.org/)
   * [matplotlib](https://matplotlib.org/)
   * [psychopy](http://www.psychopy.org/)
 
 #### Linux/MacOS (Recommended)
-##### Assuming there is already a default native version of Python on these operating systems with most of the packages required to run this code, there is very little involved in getting Muse_EEG downloaded and installed on Linux or MacOS:
+##### Assuming there is already a default native version of Python2 and Python3 on the newer UNIX systems with most of the packages required to run this code, there is very little involved in getting Muse_EEG downloaded and installed on Linux or MacOS. If for any reason, you don't have all these packages, there are links in the above [Requirements](https://github.com/mikeCplus/Muse_EEG/wiki/_new#requirements) menu where you are given a variety of options to acquire all necessary software.
 1. Make sure you open the BASH "Terminal" app.
 2. Navigate to a desired directory where you'd like MUSE_EEG to be downloaded and installed (use 'ls' to check all files and folders within the current directory, and use 'cd' to navigate to a new directory). There are many tutorials online that help teach the basics of using a BASH terminal, so we won't go into more detail here. 
-Below is a list of some extra resources that can help you get familiar with the most common bash commands necessary to use the BASH terminal. In particular, the most common commands you'll run into are: 'ls' (list), 'cd' (change directory), 'cp' (copy file/directory), 'mv'(move/rename a file), and some remote computing commands such as 'ssh' (secure shell - allows you to securely access a remote computer from your local machine), and 'scp/rsync' (secure copy/remote sync):
+Below is a list of some extra resources that can help you get familiar with the most common BASH commands necessary to use the BASH terminal. In particular, the most common commands you'll run into are: 'ls' (list), 'cd' (change directory), 'cp' (copy file/directory), 'mv'(move/rename a file), and some remote computing commands such as 'ssh' (secure shell - allows you to securely access a remote computer from your local machine), and 'scp/rsync' (secure copy/remote sync):
     * [codecademy](https://www.codecademy.com/learn/learn-the-command-line)
     * [udacity](https://www.udacity.com/course/linux-command-line-basics--ud595)
     * [learnshell](http://www.learnshell.org/)
     * [bashacademy](https://www.bash.academy/)
-3. Once you've navigated to the desired directory, you can clone (download) the MUSE_EEG repository from github into that directory using the following command in the BASH terminal, which uses SSH to download the entire repository to your selected directory:
-`git clone git@github.com:mikeCplus/Muse_EEG.git`
-If this doesn't work, you can try the alternate HTTPS link instead:
-`git clone https://github.com/mikeCplus/Muse_EEG.git`
-
+3. Once you've navigated to the desired directory, you can clone (download) the MUSE_EEG repository from github into that directory using the following command in the BASH terminal, which uses SSH to download the entire repository to your selected directory:<br /><br />
+`>> git clone git@github.com:mikeCplus/Muse_EEG.git`<br /><br />
+If this doesn't work, you can try the alternate HTTPS link instead:<br /><br />
+`>> git clone https://github.com/mikeCplus/Muse_EEG.git`<br /><br />
 You should end up with something like this:
-![A failed attempt to clone using the SSH link, followed by a successful attempt to clone using the HTTPS link.]()
-
-Everything you need will be in the 'Muse_EEG' directory.
+![A failed attempt to clone using the SSH link, followed by a successful attempt to clone using the HTTPS link.](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/clone_procedure.png)<br />
+From now on, everything you need will be in the 'Muse_EEG' directory you just downloaded.
 
 4. (Optional) You may choose to rename the Muse_EEG folder to something more meaningful (i.e. the project or study name) if you wish.
-5. (Optional) In the terminal you may choose to navigate to within your (possibly renamed) MUSE_EEG folder by using the 'cd' command.   This will make things a little easier when running the inner functions.
-6. It is quite possible you do not have the psychopy package installed by default in Python. Don't panic! There are various ways to do this. The following site explains how this can be done: http://psychopy.org/installation.html
-#### Windows 7/8/10 (Use at your own risk)
-##### There will be more information here about installing on Windows, but it should be a very similar process as Linux or MacOS if the GitBash application is used as your terminal. [[More testing to come!]]
-1. Download and Install GitBash: https://git-scm.com/download/win
+![An example of cloning the repository, listing the folder containing the repository named "Muse_EEG by default, and using the mv command to rename the main project name to "my_awesome_project](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/change_project_name.png)
+
+5. (Optional) In the terminal you may choose to navigate to within your (possibly renamed) MUSE_EEG folder by using the 'cd' command.   This will make things a little easier when running the inner functions:<br /><br />
+`>> cd Muse_EEG` <br/><br />
+Or, in the above case: <br /><br />
+`>> cd my_awesome_project`<br />
+6. It is quite possible you do not have the psychopy package installed by default in Python.
+    #### [[Good News: Don't panic!]] 
+   There are various ways to do this. The [PsychoPy](http://psychopy.org/installation.html) website explains how this can 
+   be done. Or Google it? Alexa? Whatever.
+
+#### Windows
+##### There will be more information here about installing on Windows, but it should in principle be a very similar process to Linux or MacOS if the GitBash application is used as your terminal. Expect unexpected bugs. [[More testing to come!]]
+1. Download and Install [GitBash](https://git-scm.com/download/win)
 2. Open up the GitBash terminal.
-3. Run steps 1-6 from the Linux/MacOS instalation instructions.
+3. Run steps 1-6 from the [Linux/MacOS instalation instructions](https://github.com/mikeCplus/Muse_EEG/wiki/_new#linuxmacos-recommended), but use the GitBash Terminal instead of the native Windows "Console".
 
 ### Usage
 #### Linux/MacOS
-1. In terminal type, 
->> muse-io --no-dsp --lsl-eeg EEG --preset AB --device XX:XX:XX:XX:XX:XX
-   Replace the XX's sbove with the Muse device's IP address. Leave this process running.
-2. In a new terminal window, navigate to the root Muse_EEG folder, and type
->> python study_run.py` to begin the study 
+1. Plug in the photo diode to the socket on the right side of the Muse device (the side with the button and the light).
+2. Turn on BlueTooth discovery on both your computer and the Muse headset (by pressing and holding the button on the Muse device for about 5 seconds, and you should be able to see Muse with some number under your available bluetooth devices. For now, the Muse will be 'paired' but will not be able to remain connected.
+![Muse device is "paired' in BlueTooth but does not stay connected.](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/BlueTooth_MuseSettings.png)<br />
+This is a shame. If you'd like to give up at this point, be my guest! :) <br /> <br /> <br /> <br />
+### But this is nothing literally a few bits of code cannot fix! 
+Therefore, we must run a simple one-line application in the Terminal that will run in the background and allow us to capture every sample from each channel. At 500Hz+, this is accurate enough to capture reliable (and in time, hopefully replicable) EEG data. Incredible? You be the Judge. <br />
+3. In the terminal type <br />
+`>> muse-io --no-dsp --lsl-eeg EEG --preset AB --device XX:XX:XX:XX:XX:XX`
+   Replace the XX's above with the Muse device's IP address, which can be checked here:
+![Bluetooth Settings In Ubuntu 16.04](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/bluetooth_settings.png)
+![Once you have the Muse Device's IP address, you can type the following command into your Terminal window. Here is an example of a muse-io command that will work for acquiring up to 8 channels of EEG data at known 10/20 sites](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/bluetooth_before_muse.png)
+![Once you run this command, muse-io will take a moment to search for the Muse device, and once it finds it, you should get a screen similar to this:](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/Muse_connected.png)
+This screen shows you live stats about different parameters of your Muse device. Leave this process running (You can even minimize it if you'd like) for the duration of the recording.
+
+2. In a new Terminal window (or tab), navigate to the root Muse_EEG folder, and type <br />
+`>> python study_run.py`` to begin the study 
+3. (Optional) A screen will appear giving you instructions to hold the diode against the screen. Plug it into the 
+4. And even more...
+5. But not too much :)
+#### Windows
+1. In the GitBash terminal type <br />
+>> muse-io --no-dsp --lsl-eeg EEG --preset AB --device XX:XX:XX:XX:XX:XX`
+   Replace the XX's sbove with the Muse device's IP address. Leave this process running for the duration of the recording.
+2. In a new GitBash Terminal window, navigate to the root Muse_EEG folder, and type <br />
+`>> python study_run.py`` to begin the study 
 3. There will be more...
 4. And even more...
 5. But not too much :)
 
 ### Scripts
-
 #### study_run.py
-
-**INPUT:**
-Run the current study
+##### Procedure
+* Creates a parallel process, such that one process acquires/aligns the data, and the other runs the task, both of which have access to the same UNIX timestamps and can thus record EEG data at a stable rate along with timestamps in parallel.
 **OUTPUT:**
-Lots of data!
+Output files from scripts/acquire.py
+Output file from scripts/task_skeleton.py
 
 #### scripts/acquire.py
-
-**INPUT:**
-Acquire the brain data
+**PROCEDURE**
+* Acquires the cortical (and artefact) data
 **OUTPUT:** 
-* Someone should fill this out at some point
-* This is it for now...
+* EEG amplitude data for each sample/time point (_acq.csv)
+* Aligned to be within microsecond accuracy of the original data
 
-#### scripts/task_skelleton.py
-
-**INPUT:**
-This is the file that defines the task
-This file can potentially be changed to fit different paradigms
+#### scripts/task_skeleton.py
+**PROCEDURE:**
+* This is the file that defines the task
+* This file can potentially be changed to fit different paradigms
 **OUTPUT:**
-* Presents the task of the screen
+* Presents the task on the screen
+* List of behavioral (button press) response types and latencies (_tsk.csv) 
