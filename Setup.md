@@ -4,7 +4,7 @@
 ![Muse device is "paired' in BlueTooth but does not stay connected.](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/BlueTooth_MuseSettings.png)<br />
 This is a shame. If you'd like to give up at this point, be my guest! :) <br /> <br /> <br /> <br />
    ## [[But this is nothing literally a few bits of code cannot fix!]] <br />
-   #### Therefore, we must run a simple one-line application in the Terminal that will run in the background and allow us to capture every sample from each channel. At 500Hz+, this is accurate enough to capture reliable (and in time, hopefully replicable) EEG data. Incredible? You be the Judge... <br />
+   #### Therefore, we must run a simple one-line application in the Terminal that will run in the background and allow us to capture every sample from each channel. At 500Hz+, this is accurate enough to capture accurate and reliable (and in time, hopefully replicable) EEG data. Incredible? You be the Judge... <br />
 2. But, first things first. We must determine the IP address of your Muse headset. To do this in Ubuntu, find the Bluetooth Setting Panel. Here is one way to do it: <br />
 3. Access the Bluetooth Settings from the little bluetooth icon at the top right in Ubuntu 16.04.
 ![BluetoothSettings](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/bluetooth_settings.png)
@@ -21,5 +21,5 @@ This screen displays live stats about different parameters of your Muse device. 
 
 #### Windows
 1. Turn on BlueTooth discovery on both your computer and the Muse headset (by pressing and holding the button on the Muse device for about 5 seconds, and you should be able to see Muse with some number under your available bluetooth devices. For now, the Muse will be 'paired' but will not be able to remain connected.
-2. [[WE NEED TO FIGURE OUT THE REST - [LEAVE AN ISSUE](https://github.com/mikeCplus/Muse_EEG/issues) IF A QUICK, EASY, AND ELEGANT SOLUTION IS AVAILABLE]]
+2. [[[WE NEED TO FIGURE OUT THE REST - [LEAVE AN ISSUE](https://github.com/mikeCplus/Muse_EEG/issues) IF A QUICK, EASY, AND ELEGANT SOLUTION IS AVAILABLE]]]
 3. Chances are, it's not too different from Linux/MacOS. Fingers Crossed.
