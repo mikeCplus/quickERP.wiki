@@ -22,3 +22,5 @@ ___________________________________________________________
   * [study_run.py](https://github.com/mikeCplus/Muse_EEG/wiki/Scripts#study_runpy)
   * [scripts/acquire.py](https://github.com/mikeCplus/Muse_EEG/wiki/Scripts#scriptsacquirepy)
   * [scripts/task_skeleton](https://github.com/mikeCplus/Muse_EEG/wiki/Scripts#scriptstask_skeletonpy)
+
+##### [[DISCLAIMER: If you try this in Windows the way the wiki states, it will very likely crash because muse-io does not have Windows support. We are aware Muse Direct is the new way to interact with the Muse headset, and we will work on a way to create a more platform-independent system that integrates with Muse Direct in the future. Please bear with us as we sort through all the intricacies of sending massive amounts of data over a wireless network and wait for some upcoming updates from the Muse Direct team. No need to worry. This will hopefully be a fruitful beginning to something much greater. For now, this is an after-hours project, but the future is limitless. We will get there one small step at a time. Thank you for your understanding.]]
