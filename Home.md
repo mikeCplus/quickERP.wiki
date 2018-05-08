@@ -19,8 +19,8 @@ ___________________________________________________________
   * [Windows](https://github.com/mikeCplus/Muse_EEG/wiki#windows-2)
 * [Scripts](https://github.com/mikeCplus/Muse_EEG/wiki#scripts)
   * [study_run.py](https://github.com/mikeCplus/Muse_EEG/wiki#study_runpy)
-  * [acquire.py](https://github.com/mikeCplus/Muse_EEG/wiki#scriptsacquirepy)
-  * [task_skelleton](https://github.com/mikeCplus/Muse_EEG/wiki#scriptstask_skeletonpy)
+  * [scripts/acquire.py](https://github.com/mikeCplus/Muse_EEG/wiki#scriptsacquirepy)
+  * [scripts/task_skelleton](https://github.com/mikeCplus/Muse_EEG/wiki#scriptstask_skeletonpy)
 
 ## Download and Install
 #### Requirements
