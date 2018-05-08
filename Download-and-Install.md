@@ -1,3 +1,9 @@
+##### Table of Contents
+* [Download/Install](https://github.com/mikeCplus/Muse_EEG/wiki/Download-and-Install)
+  * [Requirements](https://github.com/mikeCplus/Muse_EEG/wiki/Download-and-Install#requirements)
+  * [Linux/MacOS](https://github.com/mikeCplus/Muse_EEG/wiki/Download-and-Install#linuxmacos-recommended)
+  * [Windows](https://github.com/mikeCplus/Muse_EEG/wiki/Download-and-Install#windows)
+
 ## Download and Install
 ### Requirements
 * [Python](https://www.python.org/downloads/) (Both versions 2 and 3 should work)
