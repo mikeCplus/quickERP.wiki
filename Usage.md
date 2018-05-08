@@ -1,4 +1,7 @@
 ### Usage
+* [Linux/MacOS](https://github.com/mikeCplus/Muse_EEG/wiki/Usage#linuxmacos)
+* [Windows](https://github.com/mikeCplus/Muse_EEG/wiki/Usage#windows)
+
 #### Linux/MacOS
 1. Plug in the photo diode to the socket on the right side of the Muse device (the side with the button and the light).
 2. In a new Terminal window (or in a new tab), navigate to the root Muse_EEG folder, and type <br />
