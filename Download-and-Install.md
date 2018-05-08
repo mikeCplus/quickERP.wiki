@@ -1,11 +1,11 @@
 ## Download and Install
-#### Requirements
+### Requirements
 * [Python](https://www.python.org/downloads/) (Both versions 2 and 3 should work)
   * [numpy](http://www.numpy.org/)
   * [matplotlib](https://matplotlib.org/)
   * [psychopy](http://www.psychopy.org/)
 
-#### Linux/MacOS (Recommended)
+### Linux/MacOS (Recommended)
 ##### Assuming there is already a default native version of Python2 and Python3 on the newer UNIX systems with most of the packages required to run this code, there is very little involved in getting Muse_EEG downloaded and installed on Linux or MacOS. If for any reason, you don't have all these packages, there are links in the above [Requirements](https://github.com/mikeCplus/Muse_EEG/wiki/_new#requirements) menu where you are given a variety of options to acquire all necessary software.
 1. Make sure you open the BASH "Terminal" app.
 2. Navigate to a desired directory where you'd like MUSE_EEG to be downloaded and installed (use 'ls' to check all files and folders within the current directory, and use 'cd' to navigate to a new directory). There are many tutorials online that help teach the basics of using a BASH terminal, so we won't go into more detail here. 
@@ -34,7 +34,7 @@ Or, in the above case: <br /><br />
    There are various ways to do this. The [PsychoPy](http://psychopy.org/installation.html) website explains how this can 
    be done. Or Google it? Alexa? Whatever.
 
-#### Windows
+### Windows
 ##### There will be more information here about installing on Windows, but it should, in principle, be a very similar process to Linux or MacOS if the GitBash application is used as your terminal. Expect unexpected bugs. [[More testing to come!]]
 1. Download and Install [GitBash](https://git-scm.com/download/win)
 2. Open up the GitBash terminal.
