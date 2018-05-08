@@ -8,7 +8,7 @@ This is a shame. If you'd like to give up at this point, be my guest! :) <br /> 
 2. But, first things first. We must determine the IP address of your Muse headset. To do this in Ubuntu, find the Bluetooth Setting Panel. Here is one way to do it: <br />
 3. Access the Bluetooth Settings from the little bluetooth icon at the top right in Ubuntu 16.04.
 ![BluetoothSettings](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/bluetooth_settings.png)
-4. In this new menu, once you click on the paied Muse device, the address should appear at the right side.
+4. In this new menu, once you click on the paired Muse device, the address should appear at the right side.
 ![IPAddressExample](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/IP_example.png)
 5. Once you have the Muse Device's IP address, you can type the following command into your Terminal window. Here is an example of a muse-io command that will work for acquiring up to 8 channels of EEG data at known 10/20 sites.
 ![muse_io_cmd](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/bluetooth_before_muse.png) <br />
