@@ -82,18 +82,19 @@ This screen displays live stats about different parameters of your Muse device. 
 #### Windows
 1. Turn on BlueTooth discovery on both your computer and the Muse headset (by pressing and holding the button on the Muse device for about 5 seconds, and you should be able to see Muse with some number under your available bluetooth devices. For now, the Muse will be 'paired' but will not be able to remain connected.
 2. [[WE NEED TO FIGURE OUT THE REST - [LEAVE AN ISSUE](https://github.com/mikeCplus/Muse_EEG/issues) IF A QUICK, EASY, AND ELEGANT SOLUTION IS AVAILABLE]]
+3. Chances are, it's not too different from Linux/MacOS. Fingers Crossed.
 
 ### Usage
 #### Linux/MacOS
 1. Plug in the photo diode to the socket on the right side of the Muse device (the side with the button and the light).
-1. In a new Terminal window (or in a new tab), navigate to the root Muse_EEG folder, and type <br />
+2. In a new Terminal window (or in a new tab), navigate to the root Muse_EEG folder, and type <br />
 `>> python study_run.py`` to begin the study 
-2. (Optional) A screen will appear giving you instructions to hold the diode you plugged in earlier against the screen until a new prompt appears. This will provide valuable data about the diagnostics of the file and whether or not it can be used in further analysis.
-3. Run the entire task in a quiet, ideally artefact-free environment full of cortical data.
-4. An export script ([[NOT YET WRITTEN]]) will convert and export the resulting data into a format that can be imported into ERPScore and EEGLAB for further analysis.
+3 (Optional) A screen will appear giving you instructions to hold the diode you plugged in earlier against the screen until a new prompt appears. This will provide valuable data about the diagnostics of the file and whether or not it can be used in further analysis.
+4. Run the entire task in a quiet, ideally artefact-free environment full of cortical data.
+5. An export script ([[NOT YET WRITTEN]]) will convert and export the resulting data into a format that can be imported into ERPScore and EEGLAB for further analysis.
 #### Windows
-1. In a new GitBash terminal, navigate to the root Muse_EEG folder, and type <br />
->> python study_run.py`` to begin the study 
+1. Plug in the photo diode to the socket on the right side of the Muse device (the side with the button and the light).
+2. Follow steps 2-5 under [Linux/MacOS Usage examples] 
 
 ### Scripts
 #### study_run.py
