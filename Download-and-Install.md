@@ -35,7 +35,7 @@ From now on, everything you need will be in the 'quickERP' directory you just do
 Or, in the above case: <br /><br />
 `>> cd my_awesome_project`<br />
 6. It is quite possible you do not have the psychopy package installed by default in Python.
-    #### [[[Good News: Don't panic!]]](https://i0.wp.com/mrsecreative.com/wp-content/uploads/2017/02/IMG_334102.jpg?fit=1300%2C813&ssl=1)
+    #### ![[[Good News: Don't panic!]]](https://i0.wp.com/mrsecreative.com/wp-content/uploads/2017/02/IMG_334102.jpg?fit=1300%2C813&ssl=1)
    There are various ways to do this. The [PsychoPy](http://psychopy.org/installation.html) website explains how this can 
    be done. Or Google it? Alexa? Whatever.
 
@@ -43,7 +43,7 @@ Or, in the above case: <br /><br />
 ##### There are a **few easy** extra **fun** steps that must be taken to make this software work in Windows, but because our good friends at UNIX have provided a UNIX subsystem for Windows, this becomes almost trivial. As the software develops, I will make this so trivial it will barely be worth a mention. [[More testing to come!]]
 
 1. In Windows 10 (64-bit only), Use the search bar, or however you usually navigate to Control Panel (yes, that one from back int he 90s) and open it (I would suggest right-clicking it and clicking "Run as Administrator", just in case.
-![Look at how nice and futuristic it looks now!](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/ControlPanel.png)
+![Look at how nice and futuristic it looks now!](https://github.com/mikeCplus/quickERP/blob/master/wiki/img/ControlPanel.png)
 
 2. It might vary between versions, but from Control Panel, you will want to navigate to "Programs" or "programs and Features". I usually just search "Programs" in the Control Panel's Search Bar.
 
