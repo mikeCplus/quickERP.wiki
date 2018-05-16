@@ -31,9 +31,9 @@ From now on, everything you need will be in the 'quickERP' directory you just do
 ![An example of cloning the repository, listing the folder containing the repository named "quickERP by default, and using the mv command to rename the main project name to "my_awesome_project](https://github.com/mikeCplus/quickERP/blob/master/wiki/img/change_project_name.png)
 
 5. (Optional) In the terminal you may choose to navigate to within your (possibly renamed) quickERP folder by using the 'cd' command.   This will make things a little easier when running the inner functions:<br /><br />
-`>> cd quickERP`<br>
-Or, in the above case: <br>
-`>> cd my_awesome_project`<br>
+`>> cd quickERP`<br /><br />
+Or, in the above case: <br /><br />
+`>> cd my_awesome_project`<br /><br />
 6. It is quite possible you do not have the psychopy package installed by default in Python.
     #### ![[[Good News: Don't panic!]]](https://i0.wp.com/mrsecreative.com/wp-content/uploads/2017/02/IMG_334102.jpg?fit=1300%2C813&ssl=1)
    There are various ways to do this. The [PsychoPy](http://psychopy.org/installation.html) website explains how this can 
