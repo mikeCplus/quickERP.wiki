@@ -35,7 +35,7 @@ From now on, everything you need will be in the 'quickERP' directory you just do
 Or, in the above case: <br /><br />
 `>> cd my_awesome_project`<br />
 6. It is quite possible you do not have the psychopy package installed by default in Python.
-    #### [[Good News: Don't panic!]](https://i0.wp.com/mrsecreative.com/wp-content/uploads/2017/02/IMG_334102.jpg?fit=1300%2C813&ssl=1)
+    #### [[[Good News: Don't panic!]]](https://i0.wp.com/mrsecreative.com/wp-content/uploads/2017/02/IMG_334102.jpg?fit=1300%2C813&ssl=1)
    There are various ways to do this. The [PsychoPy](http://psychopy.org/installation.html) website explains how this can 
    be done. Or Google it? Alexa? Whatever.
 
