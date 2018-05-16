@@ -35,7 +35,7 @@ From now on, everything you need will be in the 'quickERP' directory you just do
 Or, in the above case: <br /><br />
 `>> cd my_awesome_project`<br />
 6. It is quite possible you do not have the psychopy package installed by default in Python.
-    #### [[Good News: Don't panic!]] 
+    #### [[Good News: Don't panic!]](https://i0.wp.com/mrsecreative.com/wp-content/uploads/2017/02/IMG_334102.jpg?fit=1300%2C813&ssl=1)
    There are various ways to do this. The [PsychoPy](http://psychopy.org/installation.html) website explains how this can 
    be done. Or Google it? Alexa? Whatever.
 
@@ -60,6 +60,6 @@ Or, in the above case: <br /><br />
 
 7. Now, if you are daring, you can try the 18.04LTS version, but at the time of writing this, it is too early to test a still-finicky piece of software on a still-finicky OS version. In due time, this will change as things do. So on that note, until at least mid-2019 I would stick to the older, more stable Ubuntu 16.04LTS. So, that's essentially all you need to do if you want to use all your standard UNIX command in the Windows Command Prompt. Only seven short steps! Oh wait...
 
-8. Run steps 1-6 from the [Linux/MacOS instalation instructions](https://github.com/mikeCplus/quickERP/wiki/_new#linuxmacos-recommended). But this time, obviously use the usual Windows Command Prompt instead of Terminal. ****(My sincere apologies, oh humble, faithful, patient, perhaps stubborn, but **persistent** Windows user, but at least there is a way!)***** 
+8. Run steps 1-7 from the [Linux/MacOS instalation instructions](https://github.com/mikeCplus/quickERP/wiki/_new#linuxmacos-recommended). But this time, obviously use the usual Windows Command Prompt instead of Terminal. ****(My sincere apologies, oh humble, faithful, patient, perhaps stubborn, but **persistent** Windows user, but at least there is a way!)***** 
 
 [[ DISCLAIMER: This was not meant to be a comprehensive walkthrough of setting up the UNIX subsystem for Windows: for more info, check [this link](https://www.howtogeek.com/249966/how-to-install-and-use-the-linux-bash-shell-on-windows-10/). There are many more resources and if all goes well there will be much more work in this area in coming years... ]]
