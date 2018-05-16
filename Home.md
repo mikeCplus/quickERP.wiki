@@ -8,17 +8,17 @@ ___________________________________________________________
 
 # Home
 ##### Table of Contents
-* [Download/Install](https://github.com/mikeCplus/quickERP/wiki/Download-and-Install)
+* [1. Download/Install](https://github.com/mikeCplus/quickERP/wiki/Download-and-Install)
   * [Requirements](https://github.com/mikeCplus/quickERP/wiki/Download-and-Install#requirements)
   * [Linux/MacOS](https://github.com/mikeCplus/quickERP/wiki/Download-and-Install#linuxmacos-recommended)
   * [Windows](https://github.com/mikeCplus/quickERP/wiki/Download-and-Install#windows)
-* [Setup](https://github.com/mikeCplus/quickERP/wiki/Setup)
+* [2. Setup](https://github.com/mikeCplus/quickERP/wiki/Setup)
   * [Linux/MacOS](https://github.com/mikeCplus/quickERP/wiki/Setup#linuxmacos)
   * [Windows](https://github.com/mikeCplus/quickERP/wiki/Setup#windows)
-* [Usage](https://github.com/mikeCplus/quickERP/wiki#usage)
+* [3.Usage](https://github.com/mikeCplus/quickERP/wiki#usage)
   * [Linux/MacOS](https://github.com/mikeCplus/quickERP/wiki#linuxmacos-1)
   * [Windows](https://github.com/mikeCplus/quickERP/wiki#windows-2)
-* [Scripts](https://github.com/mikeCplus/quickERP/wiki/Scripts)
+* [4.Scripts](https://github.com/mikeCplus/quickERP/wiki/Scripts)
   * [study_run.py](https://github.com/mikeCplus/quickERP/wiki/Scripts#study_runpy)
   * [scripts/acquire.py](https://github.com/mikeCplus/quickERP/wiki/Scripts#scriptsacquirepy)
   * [scripts/task_skeleton](https://github.com/mikeCplus/quickERP/wiki/Scripts#scriptstask_skeletonpy)
