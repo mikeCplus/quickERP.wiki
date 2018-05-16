@@ -31,35 +31,49 @@ From now on, everything you need will be in the 'quickERP' directory you just do
 ![An example of cloning the repository, listing the folder containing the repository named "quickERP by default, and using the mv command to rename the main project name to "my_awesome_project](https://github.com/mikeCplus/quickERP/blob/master/wiki/img/change_project_name.png)
 
 5. (Optional) In the terminal you may choose to navigate to within your (possibly renamed) quickERP folder by using the 'cd' command.   This will make things a little easier when running the inner functions:<br /><br />
-`>> cd quickERP <br/><br />
-Or, in the above case: <br /><br />
-`>> cd my_awesome_project`<br />
+`>> cd quickERP`<br>
+Or, in the above case: <br>
+`>> cd my_awesome_project`<br>
 6. It is quite possible you do not have the psychopy package installed by default in Python.
     #### ![[[Good News: Don't panic!]]](https://i0.wp.com/mrsecreative.com/wp-content/uploads/2017/02/IMG_334102.jpg?fit=1300%2C813&ssl=1)
    There are various ways to do this. The [PsychoPy](http://psychopy.org/installation.html) website explains how this can 
    be done. Or Google it? Alexa? Whatever.
 
 ### Windows
-##### There are a **few easy** extra **fun** steps that must be taken to make this software work in Windows, but because our good friends at UNIX have provided a UNIX subsystem for Windows, this becomes almost trivial. As the software develops, I will make this so trivial it will barely be worth a mention. [[More testing to come!]]
+#### There are a **few easy extra fun** steps that must be taken to make this software work in Windows, but because our good friends at UNIX have provided a UNIX subsystem for Windows, this becomes almost trivial. As the software develops, I will make this so trivial it will barely be worth a mention. {{More testing to come!}}
 
 1. In Windows 10 (64-bit only), Use the search bar, or however you usually navigate to Control Panel (yes, that one from back int he 90s) and open it (I would suggest right-clicking it and clicking "Run as Administrator", just in case.
-![Look at how nice and futuristic it looks now!](https://github.com/mikeCplus/quickERP/blob/master/wiki/img/ControlPanel.png)
+***
+![ControlPanel](https://github.com/mikeCplus/quickERP/blob/master/wiki/img/ControlPanel.png)
 
-2. It might vary between versions, but from Control Panel, you will want to navigate to "Programs" or "programs and Features". I usually just search "Programs" in the Control Panel's Search Bar.
+**Look at how nice and futuristic it looks now after all these years.**
+***
 
-3. Once you get there, navigate to the left side of the "Programs and Features" panel, and click "Turn Windows Features on or off".
-![You will see a wonderful screen like this showing all your currently installed apps. Don't judge.](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/ProgramsFeatures.png)
+2. It might vary between versions, but from Control Panel, you will want to navigate to "Programs" or "programs and Features". I usually just search "Programs" in the Control Panel's Search Bar. Once you get there, navigate to the left side of the "Programs and Features" panel, and click "Turn Windows Features on or off".
+***
+![ProgramsFeatures](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/ProgramsFeatures.png)
 
-4. Once you scroll near the bottom of the "Windows Features" window that just popped up, make sure the checkbox for "Turn Windows Features on or off" is checked:
-![And once you click the button, you should see a screen similar to this one.](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/WindowsSubsystemForLinux.png)
+**You will see a wonderful screen like this showing all your currently installed apps. Don't judge.**
+***
 
-5. Take a deep breath.
+3. Once you scroll near the bottom of the "Windows Features" window that just popped up, make sure the checkbox for "Turn Windows Features on or off" is checked:
+***
+![WinSubForLinux](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/WindowsSubsystemForLinux.png)
 
-6. See? That wasn't so bad. Now is the fun part that any phone app user will have much less trouble with. We will use our beloved Microsoft Store app (you can also conveniently find it... anywhere... in Windows 10. But if you still can't find it, search for it in the Windows search bar at the bottom of the screen. If you're still having issues, you may have bigger problems to worry about than downloading an obscure GitHub Repo. Anyway, Step 6... Open up the Microsoft Store app, and search "Ubuntu" in its search bar. :
-![You will get a screen similar to this. Clearly there are lots of smart people working on other ways to bridge the UNIX-Windows gap. Thankfully, only a small part of this is our job.](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/MicrosoftStoreUbuntu.png)
+**And once you click the button, you should see a screen similar to this one.**
+***
 
-7. Now, if you are daring, you can try the 18.04LTS version, but at the time of writing this, it is too early to test a still-finicky piece of software on a still-finicky OS version. In due time, this will change as things do. So on that note, until at least mid-2019 I would stick to the older, more stable Ubuntu 16.04LTS. So, that's essentially all you need to do if you want to use all your standard UNIX command in the Windows Command Prompt. Only seven short steps! Oh wait...
+4. Take a deep breath.
+
+5. See? That wasn't so bad. Now is the fun part that any phone app user will have much less trouble with. We will use our beloved Microsoft Store app (you can also conveniently find it... anywhere... in Windows 10). But if you still can't find it, search for it in the Windows search bar at the bottom of the screen. If you're still having issues, you may have bigger problems to worry about than downloading an obscure GitHub Repo. Anyway, Step 5... Open up the Microsoft Store app, and search "Ubuntu" in its search bar:
+***
+![MicrosoftStoreUbuntu](https://github.com/mikeCplus/Muse_EEG/blob/master/wiki/img/MicrosoftStoreUbuntu.png)
+
+**You will get a screen similar to this. Clearly there are lots of smart people working on other ways to bridge the UNIX-Windows gap. Thankfully, only a small part of this is our job.
+***
+
+6. Now, if you are daring, you can try the 18.04LTS version, but at the time of writing this, it is too early to test a still-finicky piece of software on a still-finicky OS version. In due time, this will change as things do. So on that note, until at least mid-2019 I would stick to the older, more stable Ubuntu 16.04LTS. So, that's essentially all you need to do if you want to use all your standard UNIX command in the Windows Command Prompt. Only six short steps! Oh wait...
 
 8. Run steps 1-7 from the [Linux/MacOS instalation instructions](https://github.com/mikeCplus/quickERP/wiki/_new#linuxmacos-recommended). But this time, obviously use the usual Windows Command Prompt instead of Terminal. ****(My sincere apologies, oh humble, faithful, patient, perhaps stubborn, but **persistent** Windows user, but at least there is a way!)***** 
 
-[[ DISCLAIMER: This was not meant to be a comprehensive walkthrough of setting up the UNIX subsystem for Windows: for more info, check [this link](https://www.howtogeek.com/249966/how-to-install-and-use-the-linux-bash-shell-on-windows-10/). There are many more resources and if all goes well there will be much more work in this area in coming years... ]]
+** DISCLAIMER: This was not meant to be a comprehensive walkthrough of setting up the UNIX subsystem for Windows: for more info, check [this link](https://www.howtogeek.com/249966/how-to-install-and-use-the-linux-bash-shell-on-windows-10/). There are many more resources and if all goes well there will be much more work in this area in coming years... **
