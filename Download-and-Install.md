@@ -42,7 +42,7 @@ Or, in the above case: <br /><br />
 ### Windows
 #### There are a **few easy extra fun** steps that must be taken to make this software work in Windows, but because our good friends at UNIX have provided a UNIX subsystem for Windows, this becomes almost trivial. As the software develops, I will make this so trivial it will barely be worth a mention. {{More testing to come!}}
 
-###### Also, before following the next steps, check out this [**LINK**](https://docs.microsoft.com/en-us/windows/wsl/install-win10//) first. I'm going to integrate the information from that link more seamlessly into the wiki in the near future anyway, so it's at least a good starting point.
+##### Also, before following the next steps, check out this [**LINK**](https://docs.microsoft.com/en-us/windows/wsl/install-win10//) first. I'm going to integrate the information from that link more seamlessly into the wiki in the near future anyway, so it's at least a good starting point.
 
 1. In Windows 10 (64-bit only), Use the search bar, or however you usually navigate to Control Panel (yes, that one from back int he 90s) and open it (I would suggest right-clicking it and clicking "Run as Administrator", just in case.
 ***
