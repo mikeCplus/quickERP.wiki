@@ -40,9 +40,11 @@ Or, in the above case: <br /><br />
    be done. Or Google it? Alexa? Whatever.
 
 ### Windows
-#### There are a **few easy extra fun** steps that must be taken to make this software work in Windows, but because our good friends at UNIX have provided a UNIX subsystem for Windows, this becomes almost trivial. As the software develops, I will make this so trivial it will barely be worth a mention. {{More testing to come!}}
+#### There are a **few easy extra fun** steps that must be taken to make this software work in Windows, but because our good friends at UNIX have provided a UNIX subsystem for Windows, this becomes almost trivial. 
 
-##### Also, before following the next steps, check out this [**LINK**](https://docs.microsoft.com/en-us/windows/wsl/install-win10//) first. I'm going to integrate the information from that link more seamlessly into the wiki in the near future anyway, so it's at least a good starting point.
+There is one thing you might require though, and that is one of the [**bluetooth dongles**](http://developer.choosemuse.com/hardware-firmware/bluetooth-connectivity/research-tools-bluetooth-connectivity) tested by the Muse team. There is some more supplementary information in that link as well that may be relevant to you. As the software develops, hopefully there will be less need for specialized hardware like a bluetooth dongle. At least on UNIX it does not appear to be necessary.
+
+##### Also, before following the next steps, check out this [**link**](https://docs.microsoft.com/en-us/windows/wsl/install-win10//) first. I'm going to integrate the information from that link more seamlessly into the wiki in the near future anyway, so it's at least a good starting point.
 
 1. In Windows 10 (64-bit only), Use the search bar, or however you usually navigate to Control Panel (yes, that one from back int he 90s) and open it (I would suggest right-clicking it and clicking "Run as Administrator", just in case.
 ***
