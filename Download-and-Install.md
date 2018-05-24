@@ -2,9 +2,9 @@
 * [Requirements](https://github.com/mikeCplus/quickERP/wiki/Download-and-Install#requirements)
 * [Linux/MacOS](https://github.com/mikeCplus/quickERP/wiki/Download-and-Install#linuxmacos-recommended)
 * [Windows](https://github.com/mikeCplus/quickERP/wiki/Download-and-Install#windows)
-
 ## Download and Install
 ### Requirements
+##### Reagrdless of what operating system you are using, you will need to have some basic common packages installed. Luckily, this is mostly native Python (either 2 or 3 is fine), which comes with Ubuntu with no extra effort, and it is also very easy to acquire for both Mac and Windows. There may be some issues later when it comes to psychopy in Windows, but this is no reason to abandon all hope. A workaround is coming just around the corner, so sit tight!
 * [Python](https://www.python.org/downloads/) (Both versions 2 and 3 should work)
   * [numpy](http://www.numpy.org/)
   * [matplotlib](https://matplotlib.org/)
@@ -14,12 +14,12 @@
 ##### Assuming there is already a default native version of Python2 and Python3 on the newer UNIX systems with most of the packages required to run this code, there is very little involved in getting quickERP downloaded and installed on Linux or MacOS. If for any reason, you don't have all these packages, there are links in the above [Requirements](https://github.com/mikeCplus/quickERP/wiki/_new#requirements) menu where you are given a variety of options to acquire all necessary software.
 1. Make sure you open the BASH "Terminal" app.
 2. Navigate to a desired directory where you'd like quickERP to be downloaded and installed (use 'ls' to check all files and folders within the current directory, and use 'cd' to navigate to a new directory). There are many tutorials online that help teach the basics of using a BASH terminal, so we won't go into more detail here. 
-Below is a list of some extra resources that can help you get familiar with the most common BASH commands necessary to use the BASH terminal. In particular, the most common commands you'll run into are: 'ls' (list), 'cd' (change directory), 'cp' (copy file/directory), 'mv'(move/rename a file), and some remote computing commands such as 'ssh' (secure shell - allows you to securely access a remote computer from your local machine), and 'scp/rsync' (secure copy/remote sync):
+Below is a list of some extra resources that can help you familiarize yourself with the most common BASH commands necessary to use the BASH terminal. In particular, the most common commands you'll run into are: 'ls' (list), 'cd' (change directory), 'cp' (copy file/directory), 'mv'(move/rename a file), and some remote computing commands such as 'ssh' (secure shell - allows you to securely access a remote computer from your local machine), and 'scp/rsync' (secure copy/remote sync) Here are just a few helpful links:
     * [codecademy](https://www.codecademy.com/learn/learn-the-command-line)
     * [udacity](https://www.udacity.com/course/linux-command-line-basics--ud595)
     * [learnshell](http://www.learnshell.org/)
     * [bashacademy](https://www.bash.academy/)
-3. Once you've navigated to the desired directory, you can clone (download) the quickERP repository from github into that directory using the following command in the BASH terminal, which uses SSH to download the entire repository to your selected directory:<br /><br />
+3. Once you've navigated to the desired directory, you can clone the quickERP repository from github into that directory using the following command in the BASH terminal, which uses SSH to sync the entire repository to your selected directory:<br /><br />
 `>> git clone git@github.com:mikeCplus/quickERP.git`<br /><br />
 If this doesn't work, you can try the alternate HTTPS link instead:<br /><br />
 `>> git clone https://github.com/mikeCplus/quickERP.git`<br /><br />
