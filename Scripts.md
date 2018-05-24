@@ -16,7 +16,7 @@
 ### *muse-io*
 ##### **PROCEDURE** #####
 * Here is the [**main Muse website**](http://developer.choosemuse.com/) for anyone interested.
-* One of the two parallel processes run by study_run.py. This one ensures consistent signal reception from the Muse device, and its output ends up as each of the lines in each participart's *_acq.csv file. This is what collects the raw, acquired EEG data.
+* One of the two parallel processes run by study_run.py. This one ensures consistent signal reception from the Muse device, and its output ends up as each of the lines in each participant's *_acq.csv file. This script is what collects the raw, acquired EEG data in just the way we want it.
 ##### **OUTPUT** #####
 * Output files that end up in task/participants/[pid]/*_acq.csv
 
