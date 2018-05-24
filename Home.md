@@ -1,4 +1,4 @@
-## quickERP v.0.3.9 (18.05.15)  
+## quickERP v.0.3.9 (18.05.22)  
 ##### Inspired by Brenda de Wit
 ##### Written by Mike Cichonski, Brad Kennedy, and Tyler Collins
 ##### For the Brock University Cognitive and Affective Neuroscience Laboratory (BUCANL) 
