@@ -46,7 +46,7 @@ There is one thing you might require though, and that is one of the [**bluetooth
 
 ##### Also, before following the next steps, check out this [**link**](https://docs.microsoft.com/en-us/windows/wsl/install-win10//) first. I'm going to integrate the information from that link more seamlessly into the wiki in the near future anyway, so it's at least a good starting point.
 
-1. In Windows 10 (64-bit only), Use the search bar, or however you usually navigate to Control Panel (yes, that one from back int he 90s) and open it (I would suggest right-clicking it and clicking "Run as Administrator", just in case.
+1. In Windows 10 (64-bit only), Use the search bar, or however you usually navigate to Control Panel (yes, that one from back in the 90s) and open it (I would suggest right-clicking it and clicking "Run as Administrator", just in case.
 ***
 ![ControlPanel](https://github.com/mikeCplus/quickERP/blob/master/wiki/img/ControlPanel.png)
 
