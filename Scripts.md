@@ -16,15 +16,15 @@
 ### *muse-io*
 ##### **PROCEDURE** #####
 * Here is the [**main Muse website**](http://developer.choosemuse.com/) for anyone interested.
-* One of the two parallel processes run by study_run.py. This one ensures consistent signal reception from the Muse device, and its output ends up as each of the lines in each participart's .acq file. This is what collects the raw, acquired EEG data.
+* One of the two parallel processes run by study_run.py. This one ensures consistent signal reception from the Muse device, and its output ends up as each of the lines in each participart's *_acq.csv file. This is what collects the raw, acquired EEG data.
 ##### **OUTPUT** #####
-* Output files that end up in task/participants/[pid]/*.acq
+* Output files that end up in task/participants/[pid]/*_acq.csv
 
 ### scripts/acquire.py
 ##### **PROCEDURE** #####
 * Acquires the cortical (and artefact) data
 ##### **OUTPUT** #####
-* EEG amplitude data for each sample/time point (_acq.csv)
+* EEG amplitude data for each sample/time point (*_acq.csv)
 * Aligned to be within microsecond accuracy of the original data
 
 ### scripts/task_skeleton.py
@@ -33,4 +33,4 @@
 * This file can potentially be changed to fit different paradigms
 ##### **OUTPUT** #####
 * Presents the task on the screen
-* List of behavioral (button press) response types and latencies (_tsk.csv) 
+* List of behavioral (button press) response types and latencies (*_tsk.csv)
