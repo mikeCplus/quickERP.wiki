@@ -15,6 +15,7 @@
 
 ### *muse-io*
 ##### **PROCEDURE** #####
+* Here is the (**main Muse website**)[http://developer.choosemuse.com/] for anyone interested.
 * One of the two parallel processes run by study_run.py. This one ensures consistent signal reception from the Muse device, and its output ends up as each of the lines in each participart's .acq file. This is what collects the raw, acquired EEG data.
 ##### **OUTPUT** #####
 * Output files that end up in task/participants/[pid]/*.acq
